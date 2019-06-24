@@ -4,3 +4,4 @@ In addition, the mACM Messaging Mediator introduces the concept of a channel and
 
 It is the intention that these channel and service combinations may easily be extended through implementation of interfaces defined in the component. The diagram below shows a high level overview of the component. “Other” and “SMS” are channels. “twilio”, “clickatell” and “rapidpro” are services implemented in those channels.
 
+[[images/overview.png]]
