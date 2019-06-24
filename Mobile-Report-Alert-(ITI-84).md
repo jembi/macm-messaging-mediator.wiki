@@ -1,6 +1,6 @@
 The Mobile Alert (ITI-84 transaction) is initiated by reporters to trigger the mACM Message mediator to send an alert. The ITI-85 transaction is a Communication Request FHIR resource with the following constraints. More details are available in the IHE profile. The below is an example (not the telecom field is currently invalid since it needs to be of type array) 
-
-`{
+```
+{
   "resourceType": "CommunicationRequest",
   "status": "active",
   "contained": [{
@@ -46,7 +46,8 @@ The Mobile Alert (ITI-84 transaction) is initiated by reporters to trigger the m
   "extension" : [{
       "url" : "CommunicationRequest.channel",
       "valueString" : "sms:twilio"
-  }]}`
+  }]}
+```
 
 The following sequence diagram shows the sequence of messaging between the relevant components as a result of the Alert Reporter sending an ITI-84 Communication Request into the Mediator.
 
