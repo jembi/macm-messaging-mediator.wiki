@@ -67,8 +67,8 @@ The following sequence diagram shows the sequence of messaging between the relev
 * Responses are sent to the alert reporter using the Operation Outcome FHIR resource. The resource is used to handle both successful and failed transactions. 
 * The Operation Outcome resource is used in conjunction with normal HTTP status codes. The component supports HTTP status code 202 for success, 400 for invalid requests(failed validations), 404 for unsupported API endpoints, and 500 for any server errors.
 
-## Twilio(external service)
-* Twilio is one of many external messaging services that can be used for the sending of messages. The mediator comes with default implementations for Twilio and Clickatell services.
+## Channel-Service
+* Twilio Channel is an example of a Channel-Service. It is one of many external messaging services that can be used for the sending of messages. The mediator comes with default implementations for Twilio and Clickatell services.
 * Some messaging services support message delivery updates via webhooks. The component supports these services by exposing a webhook endpoint for each channel and service. 
 * Each service adapter is allowed to handle the webhook call and produce data required for creating a new Communication resource. A new Communication resource linked to the original CommunicationRequest resource is then created and persisted to Hearth.
 
