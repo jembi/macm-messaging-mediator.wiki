@@ -76,6 +76,24 @@ Example
 }
 ```
 
+<table>
+  <tr>
+    <td>Field</td>
+    <td>Value</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>url</td>
+    <td>Communicaiton.channel</td>
+    <td>The url field describes the extension to be used as defined in the FHIR specification. This field is required and must be set to "Communication.channel"</td>
+  </tr>
+  <tr>
+    <td>valueString</td>
+    <td>[channel]:[service]</td>
+    <td>This field describes the data type and value of the extension. In our case, the value must be a string containing the channel and service name separated by a colon.</td>
+  </tr>
+</table>
+
 ## Channel and Service configuration
 ```
 {
